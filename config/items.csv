@@ -1,0 +1,753 @@
+﻿# Item Manager static table
+# Generated from decrypted game Language_Chinese TextAssets in this game directory.
+# Columns: category,type,id,name,source
+# source: core, dlc1, dlc2, dlc3, dlc4, dlc5, dlcmusic
+category,type,id,name,source
+金钱,Money,0,金钱,core
+食材,Ingredient,0,鸡蛋,core
+食材,Ingredient,1,猪肉,core
+食材,Ingredient,2,牛肉,core
+食材,Ingredient,3,鹿肉,core
+食材,Ingredient,4,野猪肉,core
+食材,Ingredient,5,豆腐,core
+食材,Ingredient,6,土豆,core
+食材,Ingredient,7,洋葱,core
+食材,Ingredient,8,南瓜,core
+食材,Ingredient,9,萝卜,core
+食材,Ingredient,10,海苔,core
+食材,Ingredient,11,鳟鱼,core
+食材,Ingredient,12,八目鳗,core
+食材,Ingredient,13,三文鱼,core
+食材,Ingredient,14,金枪鱼,core
+食材,Ingredient,15,黑毛猪肉,core
+食材,Ingredient,16,和牛,core
+食材,Ingredient,17,蘑菇,core
+食材,Ingredient,18,松露,core
+食材,Ingredient,19,极上金枪鱼,core
+食材,Ingredient,20,河豚,core
+食材,Ingredient,21,桃子,core
+食材,Ingredient,22,白果,core
+食材,Ingredient,23,虾,core
+食材,Ingredient,24,蜂蜜,core
+食材,Ingredient,25,蝉蜕,core
+食材,Ingredient,26,幻昙华,core
+食材,Ingredient,27,露水,core
+食材,Ingredient,28,竹笋,core
+食材,Ingredient,29,黄油,core
+食材,Ingredient,30,面粉,core
+食材,Ingredient,31,竹子,core
+食材,Ingredient,32,糯米,core
+食材,Ingredient,33,月光草,core
+食材,Ingredient,34,冰块,core
+食材,Ingredient,35,辣椒,core
+食材,Ingredient,36,葡萄,core
+食材,Ingredient,2000,并蒂莲,core
+酒水,Beverage,0,绿茶,core
+酒水,Beverage,1,果味High Ball,core
+酒水,Beverage,2,果味SOUR,core
+酒水,Beverage,3,淇,core
+酒水,Beverage,4,超ZUN啤酒,core
+酒水,Beverage,5,日月星,core
+酒水,Beverage,6,梅酒,core
+酒水,Beverage,7,天狗踊,core
+酒水,Beverage,8,猩红恶魔,core
+酒水,Beverage,9,神之麦,core
+酒水,Beverage,10,水獭祭,core
+酒水,Beverage,11,晓,core
+酒水,Beverage,12,雀酒,core
+酒水,Beverage,13,红魔馆红茶,core
+酒水,Beverage,14,阿芙加朵,core
+酒水,Beverage,15,红雾,core
+酒水,Beverage,16,尼格罗尼,core
+酒水,Beverage,17,教父,core
+酒水,Beverage,18,风祝,core
+酒水,Beverage,19,冬酿,core
+酒水,Beverage,20,十四夜,core
+酒水,Beverage,21,火鼠裘,core
+酒水,Beverage,22,玉露茶,core
+酒水,Beverage,23,月面火箭,core
+酒水,Beverage,24,牛奶,core
+酒水,Beverage,25,红柚果汁,core
+酒水,Beverage,26,波子汽水,core
+酒水,Beverage,27,冰山毛玉冻柠,core
+酒水,Beverage,28,"""大冰棍儿!""",core
+厨具,Cooker,0,煮锅,core
+厨具,Cooker,1,烧烤架,core
+厨具,Cooker,2,油锅,core
+厨具,Cooker,3,蒸锅,core
+厨具,Cooker,4,料理台,core
+厨具,Cooker,5,夜雀·煮锅,core
+厨具,Cooker,6,夜雀·烧烤架,core
+厨具,Cooker,7,夜雀·油锅,core
+厨具,Cooker,8,夜雀·蒸锅,core
+厨具,Cooker,9,夜雀·料理台,core
+厨具,Cooker,10,超·煮锅,core
+厨具,Cooker,11,超·烧烤架,core
+厨具,Cooker,12,超·油锅,core
+厨具,Cooker,13,超·蒸锅,core
+厨具,Cooker,14,超·料理台,core
+厨具,Cooker,15,极·煮锅,core
+厨具,Cooker,16,极·烧烤架,core
+厨具,Cooker,17,极·油锅,core
+厨具,Cooker,18,极·蒸锅,core
+厨具,Cooker,19,极·料理台,core
+厨具,Cooker,20,核能·煮锅,core
+厨具,Cooker,21,核能·烧烤架,core
+厨具,Cooker,22,核能·油锅,core
+厨具,Cooker,23,核能·蒸锅,core
+厨具,Cooker,24,核能·料理台,core
+厨具,Cooker,25,可疑·煮锅,core
+厨具,Cooker,26,可疑·烧烤架,core
+厨具,Cooker,27,可疑·油锅,core
+厨具,Cooker,28,可疑·蒸锅,core
+厨具,Cooker,29,可疑·料理台,core
+厨具,Cooker,30,月见·煮锅,core
+厨具,Cooker,31,月见·烧烤架,core
+厨具,Cooker,32,月见·油锅,core
+厨具,Cooker,33,月见·蒸锅,core
+厨具,Cooker,34,月见·料理台,core
+厨具,Cooker,35,蒸锅「地心热能」,core
+厨具,Cooker,36,烧烤架「八卦炉」,core
+厨具,Cooker,37,油锅「流水线」,core
+厨具,Cooker,38,煮锅「魔女的小锅炉」,core
+厨具,Cooker,39,料理台「居合斩」,core
+道具,Item,-2,雀酒屋工作装,core
+道具,Item,-1,夜雀服,core
+道具,Item,0,万份特典感谢信,core
+道具,Item,1,签名色纸,core
+道具,Item,2,香霖堂打折券,core
+道具,Item,3,奇怪的石头,core
+道具,Item,4,古朴的铜钱,core
+道具,Item,5,破损的符咒,core
+道具,Item,6,红色的宝石,core
+道具,Item,7,发光的竹子,core
+道具,Item,8,灵梦给的护符,core
+道具,Item,9,白玉楼的地图,core
+道具,Item,10,幽紫色的灯笼,core
+道具,Item,11,唱片「妖怪兽道」 ~ 其一,core
+道具,Item,12,唱片「人间之里」 ~ 其一,core
+道具,Item,13,唱片「博丽神社」 ~ 其一,core
+道具,Item,14,唱片「红魔馆」 ~ 其一,core
+道具,Item,15,唱片「迷途竹林」 ~ 其一,core
+道具,Item,16,唱片「白玉楼」 ~ 其一,core
+道具,Item,17,风车,core
+道具,Item,18,红色灯笼,core
+道具,Item,19,可疑的瓶子,core
+道具,Item,20,灵梦的回复,core
+道具,Item,21,萃香的回复,core
+道具,Item,22,天子的回复,core
+道具,Item,23,黑色套装,core
+道具,Item,24,中华风校服,core
+道具,Item,25,褪色的巫女服,core
+道具,Item,26,睡衣,core
+道具,Item,27,访问着和服,core
+道具,Item,28,银杏之叶,core
+道具,Item,29,银色的青蛙硬币,core
+道具,Item,30,金色的青蛙硬币,core
+道具,Item,31,水手服,core
+道具,Item,32,招财猫,core
+道具,Item,33,富贵牡丹,core
+道具,Item,34,强运桃子,core
+道具,Item,35,乐团服,core
+道具,Item,36,唱片「妖怪兽道」 ~ 其二,core
+道具,Item,37,唱片「妖怪兽道」 ~ 其三,core
+道具,Item,38,唱片「人间之里」 ~ 其二,core
+道具,Item,39,唱片「人间之里」 ~ 其三,core
+道具,Item,40,唱片「博丽神社」 ~ 其二,core
+道具,Item,41,唱片「博丽神社」 ~ 其三,core
+道具,Item,42,唱片「红魔馆」 ~ 其二,core
+道具,Item,43,唱片「红魔馆」 ~ 其三,core
+道具,Item,44,唱片「迷途竹林」 ~ 其二,core
+道具,Item,45,唱片「迷途竹林」 ~ 其三,core
+道具,Item,46,唱片「白玉楼」 ~ 其二,core
+道具,Item,47,唱片「白玉楼」 ~ 其三,core
+道具,Item,48,红美铃的签名照,core
+道具,Item,49,土龙罐,core
+道具,Item,50,胖滚君,core
+道具,Item,51,幸运的素兔？,core
+道具,Item,52,幸运四叶草,core
+道具,Item,53,猫豆腐老师的异世界宣传漫画,core
+道具,Item,54,万圣节特典晚装,core
+道具,Item,55,水手服·冬,core
+道具,Item,56,偶像服,core
+道具,Item,57,锦绣中华娃娃,core
+道具,Item,58,执事服,core
+道具,Item,59,圣诞节特典晚装,core
+道具,Item,60,蛋糕裙,core
+道具,Item,61,妖精服,core
+道具,Item,62,喜之面,core
+道具,Item,63,怒之面,core
+道具,Item,64,哀之面,core
+道具,Item,65,乐之面,core
+料理,Food,0,海鲜味噌汤,core
+料理,Food,1,豆腐味噌,core
+料理,Food,2,力量汤,core
+料理,Food,3,猪肉鳟鱼熏,core
+料理,Food,4,烤八目鳗,core
+料理,Food,5,能量串,core
+料理,Food,6,二天一流,core
+料理,Food,7,饭团,core
+料理,Food,8,炙猪肉饭团,core
+料理,Food,9,温暖饭团,core
+料理,Food,10,樱落雪,core
+料理,Food,11,炒肉丝,core
+料理,Food,12,冷豆腐,core
+料理,Food,13,红烧鳗鱼,core
+料理,Food,14,土豆可乐饼,core
+料理,Food,15,野味加农,core
+料理,Food,16,猪肉盖浇饭,core
+料理,Food,17,牛肉盖浇饭,core
+料理,Food,18,炸八目鳗,core
+料理,Food,19,蔬菜专辑,core
+料理,Food,20,白雪,core
+料理,Food,21,豆腐锅,core
+料理,Food,22,杂炊,core
+料理,Food,23,刺身拼盘,core
+料理,Food,24,大奢宴,core
+料理,Food,25,豚骨拉面,core
+料理,Food,26,岩浆,core
+料理,Food,27,香炸蝉蜕,core
+料理,Food,28,露水煮蛋,core
+料理,Food,29,幻昙花糕,core
+料理,Food,30,赛熊掌,core
+料理,Food,31,秘制小鱼干,core
+料理,Food,32,凉菜雕花,core
+料理,Food,33,桃花羹,core
+料理,Food,34,北极甜虾蜜桃色拉,core
+料理,Food,35,油豆腐,core
+料理,Food,36,诗礼银杏,core
+料理,Food,37,真·海鲜味噌汤,core
+料理,Food,38,烤蘑菇,core
+料理,Food,39,煮豆腐,core
+料理,Food,40,炸猪肉排,core
+料理,Food,41,黄油牛排,core
+料理,Food,42,意式烩饭,core
+料理,Food,43,惠灵顿牛排,core
+料理,Food,44,班尼迪克蛋,core
+料理,Food,45,热松饼,core
+料理,Food,46,司康饼,core
+料理,Food,47,香煎三文鱼,core
+料理,Food,48,奶油炖菜,core
+料理,Food,49,蜜汁叉烧,core
+料理,Food,50,白果萝卜排骨汤,core
+料理,Food,51,竹取姬,core
+料理,Food,52,不死鸟,core
+料理,Food,53,月光团子,core
+料理,Food,54,麻薯,core
+料理,Food,55,白桃生八桥,core
+料理,Food,56,月之恋人,core
+料理,Food,57,猪鹿蝶,core
+料理,Food,58,流水素面,core
+料理,Food,59,竹笋炒肉,core
+料理,Food,60,竹筒蒸蛋,core
+料理,Food,61,蓬莱玉枝,core
+料理,Food,62,臭豆腐,core
+料理,Food,63,华光玉煎包,core
+料理,Food,64,麻婆豆腐,core
+料理,Food,65,水煮鱼,core
+料理,Food,66,月饼,core
+料理,Food,67,毛玉三色冰激凌,core
+料理,Food,68,毛玉熔岩豆腐,core
+料理,Food,69,猩红恶魔蛋糕,core
+料理,Food,70,无意识妖怪慕斯,core
+料理,Food,71,水饺,core
+料理,Food,72,汤圆,core
+食谱,Recipe,0,海鲜味噌汤,core
+食谱,Recipe,1,豆腐味噌,core
+食谱,Recipe,2,力量汤,core
+食谱,Recipe,3,猪肉鳟鱼熏,core
+食谱,Recipe,4,烤八目鳗,core
+食谱,Recipe,5,能量串,core
+食谱,Recipe,6,二天一流,core
+食谱,Recipe,7,饭团,core
+食谱,Recipe,8,炙猪肉饭团,core
+食谱,Recipe,9,温暖饭团,core
+食谱,Recipe,10,樱落雪,core
+食谱,Recipe,11,炒肉丝,core
+食谱,Recipe,12,冷豆腐,core
+食谱,Recipe,13,红烧鳗鱼,core
+食谱,Recipe,14,土豆可乐饼,core
+食谱,Recipe,15,野味加农,core
+食谱,Recipe,16,猪肉盖浇饭,core
+食谱,Recipe,17,牛肉盖浇饭,core
+食谱,Recipe,18,炸八目鳗,core
+食谱,Recipe,19,蔬菜专辑,core
+食谱,Recipe,20,白雪,core
+食谱,Recipe,21,豆腐锅,core
+食谱,Recipe,22,杂炊,core
+食谱,Recipe,23,刺身拼盘,core
+食谱,Recipe,24,大奢宴,core
+食谱,Recipe,25,豚骨拉面,core
+食谱,Recipe,26,岩浆,core
+食谱,Recipe,27,香炸蝉蜕,core
+食谱,Recipe,28,露水煮蛋,core
+食谱,Recipe,29,幻昙花糕,core
+食谱,Recipe,30,赛熊掌,core
+食谱,Recipe,31,秘制小鱼干,core
+食谱,Recipe,32,凉菜雕花,core
+食谱,Recipe,33,桃花羹,core
+食谱,Recipe,34,北极甜虾蜜桃色拉,core
+食谱,Recipe,35,油豆腐,core
+食谱,Recipe,36,诗礼银杏,core
+食谱,Recipe,37,真·海鲜味噌汤,core
+食谱,Recipe,38,烤蘑菇,core
+食谱,Recipe,39,煮豆腐,core
+食谱,Recipe,40,炸猪肉排,core
+食谱,Recipe,41,黄油牛排,core
+食谱,Recipe,42,意式烩饭,core
+食谱,Recipe,43,惠灵顿牛排,core
+食谱,Recipe,44,班尼迪克蛋,core
+食谱,Recipe,45,热松饼,core
+食谱,Recipe,46,司康饼,core
+食谱,Recipe,47,香煎三文鱼,core
+食谱,Recipe,48,奶油炖菜,core
+食谱,Recipe,49,蜜汁叉烧,core
+食谱,Recipe,50,白果萝卜排骨汤,core
+食谱,Recipe,51,竹取姬,core
+食谱,Recipe,52,不死鸟,core
+食谱,Recipe,53,月光团子,core
+食谱,Recipe,54,麻薯,core
+食谱,Recipe,55,白桃生八桥,core
+食谱,Recipe,56,月之恋人,core
+食谱,Recipe,57,猪鹿蝶,core
+食谱,Recipe,58,流水素面,core
+食谱,Recipe,59,竹笋炒肉,core
+食谱,Recipe,60,竹筒蒸蛋,core
+食谱,Recipe,61,蓬莱玉枝,core
+食谱,Recipe,62,臭豆腐,core
+食谱,Recipe,63,华光玉煎包,core
+食谱,Recipe,64,麻婆豆腐,core
+食谱,Recipe,65,水煮鱼,core
+食谱,Recipe,66,月饼,core
+食谱,Recipe,67,毛玉三色冰激凌,core
+食谱,Recipe,68,毛玉熔岩豆腐,core
+食谱,Recipe,69,猩红恶魔蛋糕,core
+食谱,Recipe,70,无意识妖怪慕斯,core
+食谱,Recipe,71,水饺,core
+食谱,Recipe,72,汤圆,core
+酒水,Beverage,1000,大吟酿,dlc1
+酒水,Beverage,1001,咖啡,dlc1
+酒水,Beverage,1002,妖精雨露,dlc1
+酒水,Beverage,1003,古法奶油冰沙,dlc1
+酒水,Beverage,1004,普通健身茶,dlc1
+厨具,Cooker,1000,「星尘鼎沸」,dlc1
+道具,Item,1001,冬季水手服,dlc1
+道具,Item,1002,魔女服,dlc1
+道具,Item,1003,地藏人偶,dlc1
+道具,Item,1004,河童重工电话机,dlc1
+道具,Item,1005,唱片「妖怪之山」 ~ 其一,dlc1
+道具,Item,1006,唱片「妖怪之山」 ~ 其二,dlc1
+道具,Item,1007,唱片「妖怪之山」 ~ 其三,dlc1
+道具,Item,1008,唱片「魔法之森」 ~ 其一,dlc1
+道具,Item,1009,唱片「魔法之森」 ~ 其二,dlc1
+道具,Item,1010,唱片「魔法之森」 ~ 其三,dlc1
+道具,Item,1011,唱片「血池地狱」,dlc1
+徽章,Badge,1000,地狱大胃王制霸的证明,dlc1
+料理,Food,1000,炸虾天妇罗,dlc1
+料理,Food,1001,黄金酥鱼饼,dlc1
+料理,Food,1002,全肉盛宴,dlc1
+料理,Food,1003,腌黄瓜,dlc1
+料理,Food,1004,奶油焗蟹,dlc1
+料理,Food,1005,拟尻子玉,dlc1
+料理,Food,1006,大阪烧,dlc1
+料理,Food,1007,章鱼烧,dlc1
+料理,Food,1008,海胆刺身,dlc1
+料理,Food,1009,蘑菇肉片,dlc1
+料理,Food,1010,秘制鲜菌煲,dlc1
+料理,Food,1011,蘑女的舞踏烩,dlc1
+料理,Food,1012,奶香蘑菇汤,dlc1
+料理,Food,1013,普通小蛋糕,dlc1
+料理,Food,1014,七色羊羹,dlc1
+料理,Food,1015,手握寿司,dlc1
+料理,Food,1016,南瓜虾盅,dlc1
+料理,Food,1017,幻想佛跳墙,dlc1
+食谱,Recipe,1000,炸虾天妇罗,dlc1
+食谱,Recipe,1001,黄金酥鱼饼,dlc1
+食谱,Recipe,1002,全肉盛宴,dlc1
+食谱,Recipe,1003,腌黄瓜,dlc1
+食谱,Recipe,1004,奶油焗蟹,dlc1
+食谱,Recipe,1005,拟尻子玉,dlc1
+食谱,Recipe,1006,大阪烧,dlc1
+食谱,Recipe,1007,章鱼烧,dlc1
+食谱,Recipe,1008,海胆刺身,dlc1
+食谱,Recipe,1009,蘑菇肉片,dlc1
+食谱,Recipe,1010,秘制鲜菌煲,dlc1
+食谱,Recipe,1011,蘑女的舞踏烩,dlc1
+食谱,Recipe,1012,奶香蘑菇汤,dlc1
+食谱,Recipe,1013,普通小蛋糕,dlc1
+食谱,Recipe,1014,七色羊羹,dlc1
+食谱,Recipe,1015,手握寿司,dlc1
+食谱,Recipe,1016,南瓜虾盅,dlc1
+食谱,Recipe,1017,幻想佛跳墙,dlc1
+食材,Ingredient,2001,柠檬,dlc2
+酒水,Beverage,2000,鬼杀,dlc2
+酒水,Beverage,2001,气保健,dlc2
+酒水,Beverage,2002,古明地冰激凌,dlc2
+厨具,Cooker,2000,「纯粹炼狱」,dlc2
+道具,Item,2001,花魁浴衣,dlc2
+道具,Item,2002,星尘披风套装,dlc2
+道具,Item,2003,觉之眼,dlc2
+道具,Item,2004,仇返人形,dlc2
+道具,Item,2005,唱片「旧地狱」 ~ 其一,dlc2
+道具,Item,2006,唱片「旧地狱」 ~ 其二,dlc2
+道具,Item,2007,唱片「旧地狱」 ~ 其三,dlc2
+道具,Item,2008,唱片「地灵殿」 ~ 其一,dlc2
+道具,Item,2009,唱片「地灵殿」 ~ 其二,dlc2
+道具,Item,2010,唱片「地灵殿」 ~ 其三,dlc2
+道具,Item,2011,唱片「怪诞料理大赛」~ 其一,dlc2
+道具,Item,2012,唱片「怪诞料理大赛」~ 其二,dlc2
+道具,Item,2013,唱片「怪诞料理大赛」~ 其三,dlc2
+道具,Item,2014,黑谷山女的推荐函,dlc2
+道具,Item,2015,水桥帕露西的推荐函,dlc2
+道具,Item,2016,星熊勇仪的推荐函,dlc2
+道具,Item,2017,古明地觉的推荐函,dlc2
+道具,Item,2018,火焰猫燐的推荐函,dlc2
+道具,Item,2019,灵乌路空的推荐函,dlc2
+徽章,Badge,2000,怪诞妖怪制霸的证明-简单,dlc2
+徽章,Badge,2001,怪诞妖怪制霸的证明-普通,dlc2
+徽章,Badge,2002,怪诞妖怪制霸的证明-高级,dlc2
+徽章,Badge,2003,怪诞妖怪制霸的证明-疯狂,dlc2
+料理,Food,2000,丧气芝士条,dlc2
+料理,Food,2001,阴郁水果派,dlc2
+料理,Food,2002,绝叫关东煮,dlc2
+料理,Food,2003,脆旋风,dlc2
+料理,Food,2004,仰望天花板派,dlc2
+料理,Food,2005,兜甲蒸糕,dlc2
+料理,Food,2006,狮子头,dlc2
+料理,Food,2007,巨人玉子烧,dlc2
+料理,Food,2008,大江户船祭,dlc2
+料理,Food,2009,樱花布丁,dlc2
+料理,Food,2010,提神布丁,dlc2
+料理,Food,2011,燃尽布丁,dlc2
+料理,Food,2012,猫饭,dlc2
+料理,Food,2013,三文鱼天妇罗,dlc2
+料理,Food,2014,鱼跃龙门,dlc2
+料理,Food,2015,芝士蛋,dlc2
+料理,Food,2016,一击☆必杀,dlc2
+料理,Food,2017,地狱激辛警告！,dlc2
+食谱,Recipe,2000,丧气芝士条,dlc2
+食谱,Recipe,2001,阴郁水果派,dlc2
+食谱,Recipe,2002,绝叫关东煮,dlc2
+食谱,Recipe,2003,脆旋风,dlc2
+食谱,Recipe,2004,仰望天花板派,dlc2
+食谱,Recipe,2005,兜甲蒸糕,dlc2
+食谱,Recipe,2006,狮子头,dlc2
+食谱,Recipe,2007,巨人玉子烧,dlc2
+食谱,Recipe,2008,大江户船祭,dlc2
+食谱,Recipe,2009,樱花布丁,dlc2
+食谱,Recipe,2010,提神布丁,dlc2
+食谱,Recipe,2011,燃尽布丁,dlc2
+食谱,Recipe,2012,猫饭,dlc2
+食谱,Recipe,2013,三文鱼天妇罗,dlc2
+食谱,Recipe,2014,鱼跃龙门,dlc2
+食谱,Recipe,2015,芝士蛋,dlc2
+食谱,Recipe,2016,一击☆必杀,dlc2
+食谱,Recipe,2017,地狱激辛警告！,dlc2
+食材,Ingredient,3000,莲子,dlc3
+食材,Ingredient,3001,地瓜,dlc3
+食材,Ingredient,3002,松子,dlc3
+食材,Ingredient,3003,板栗,dlc3
+酒水,Beverage,3000,杨枝甘露,dlc3
+酒水,Beverage,3001,麒麟,dlc3
+厨具,Cooker,3000,「紫薇天火」,dlc3
+道具,Item,3000,飞碟老虎机,dlc3
+道具,Item,3001,海盗服,dlc3
+道具,Item,3002,仙女服,dlc3
+道具,Item,3003,唱片「命莲寺」 ~ 其一,dlc3
+道具,Item,3004,唱片「命莲寺」 ~ 其二,dlc3
+道具,Item,3005,唱片「命莲寺」 ~ 其三,dlc3
+道具,Item,3006,唱片「神灵庙」 ~ 其一,dlc3
+道具,Item,3007,唱片「神灵庙」 ~ 其二,dlc3
+道具,Item,3008,唱片「神灵庙」 ~ 其三,dlc3
+道具,Item,3009,唱片「国宴大赛」 ~ 其一,dlc3
+道具,Item,3010,唱片「国宴大赛」 ~ 其二,dlc3
+道具,Item,3011,唱片「国宴大赛」 ~ 其三,dlc3
+道具,Item,3012,乐服,dlc3
+徽章,Badge,3000,博丽大祭料理赛徽章,dlc3
+徽章,Badge,3001,博丽大祭摇滚赛徽章,dlc3
+料理,Food,3000,烤地瓜,dlc3
+料理,Food,3001,瘦马团子,dlc3
+料理,Food,3002,惊吓！大冒险,dlc3
+料理,Food,3003,比斯开湾饼干,dlc3
+料理,Food,3004,海盗熏肉,dlc3
+料理,Food,3005,罗汉上素,dlc3
+料理,Food,3006,云山棉花糖,dlc3
+料理,Food,3007,圣白莲子糕,dlc3
+料理,Food,3008,幻想星莲船,dlc3
+料理,Food,3009,松子糕,dlc3
+料理,Food,3010,白鹿贞松,dlc3
+料理,Food,3011,太极八卦鱼肚,dlc3
+料理,Food,3012,蜜饯栗子,dlc3
+料理,Food,3013,天师板栗焖菇,dlc3
+料理,Food,3014,荷花鱼米盏,dlc3
+料理,Food,3015,拔丝地瓜,dlc3
+料理,Food,3016,香煎双菇肉卷,dlc3
+料理,Food,3017,什锦天妇罗,dlc3
+食谱,Recipe,3000,烤地瓜,dlc3
+食谱,Recipe,3001,瘦马团子,dlc3
+食谱,Recipe,3002,惊吓！大冒险,dlc3
+食谱,Recipe,3003,比斯开湾饼干,dlc3
+食谱,Recipe,3004,海盗熏肉,dlc3
+食谱,Recipe,3005,罗汉上素,dlc3
+食谱,Recipe,3006,云山棉花糖,dlc3
+食谱,Recipe,3007,圣白莲子糕,dlc3
+食谱,Recipe,3008,幻想星莲船,dlc3
+食谱,Recipe,3009,松子糕,dlc3
+食谱,Recipe,3010,白鹿贞松,dlc3
+食谱,Recipe,3011,太极八卦鱼肚,dlc3
+食谱,Recipe,3012,蜜饯栗子,dlc3
+食谱,Recipe,3013,天师板栗焖菇,dlc3
+食谱,Recipe,3014,荷花鱼米盏,dlc3
+食谱,Recipe,3015,拔丝地瓜,dlc3
+食谱,Recipe,3016,香煎双菇肉卷,dlc3
+食谱,Recipe,3017,什锦天妇罗,dlc3
+食材,Ingredient,4000,梅子,dlc4
+食材,Ingredient,4001,红豆,dlc4
+食材,Ingredient,4002,鲜花,dlc4
+食材,Ingredient,4003,香椿,dlc4
+食材,Ingredient,4004,西红柿,dlc4
+酒水,Beverage,4000,天地无用,dlc4
+酒水,Beverage,4001,伶人醉,dlc4
+厨具,Cooker,4000,「冯风渡御」,dlc4
+道具,Item,4000,普通的钓鱼竿,dlc4
+道具,Item,4001,超级钓鱼竿,dlc4
+道具,Item,4003,花的报恩,dlc4
+道具,Item,4004,番长服,dlc4
+道具,Item,4005,唱片「太阳花田」 ~ 其一,dlc4
+道具,Item,4006,唱片「太阳花田」 ~ 其二,dlc4
+道具,Item,4007,唱片「太阳花田」 ~ 其三,dlc4
+道具,Item,4008,唱片「辉针城」 ~ 其一,dlc4
+道具,Item,4009,唱片「辉针城」 ~ 其二,dlc4
+道具,Item,4010,唱片「辉针城」 ~ 其三,dlc4
+道具,Item,4011,唱片「抓鬼比赛」 ~ 其一,dlc4
+道具,Item,4012,唱片「抓鬼比赛」 ~ 其二,dlc4
+道具,Item,4013,唱片「抓鬼比赛」 ~ 其三,dlc4
+道具,Item,4100,断裂的罪人锁链,dlc4
+道具,Item,4101,鲱鱼罐头,dlc4
+道具,Item,4102,遗忘的帽子,dlc4
+道具,Item,4103,鲤鱼旗,dlc4
+道具,Item,4104,山茶花发饰,dlc4
+道具,Item,4105,鲸鱼帽子,dlc4
+道具,Item,4106,冻青蛙,dlc4
+道具,Item,4107,窃贼遗漏的魔法书,dlc4
+道具,Item,4108,儿童座椅,dlc4
+道具,Item,4109,破损的阴阳玉,dlc4
+道具,Item,4110,破损的金平糖罐,dlc4
+道具,Item,4111,可拆卸耳朵,dlc4
+道具,Item,4112,空白卡牌,dlc4
+道具,Item,4113,神奇手套,dlc4
+道具,Item,4114,河童的假发,dlc4
+道具,Item,4115,附魔钓鱼竿,dlc4
+道具,Item,4116,谜之盾牌仿制品,dlc4
+道具,Item,4117,天丛云剑,dlc4
+道具,Item,4118,血池地狱旅游传单,dlc4
+道具,Item,4119,旧地狱花魁的明信片,dlc4
+道具,Item,4120,审判账,dlc4
+道具,Item,4121,仿制的希望之面,dlc4
+道具,Item,4122,紫色的电话机,dlc4
+道具,Item,4123,猫猫胸针,dlc4
+道具,Item,4124,没底的舀子,dlc4
+道具,Item,4125,宝塔,dlc4
+道具,Item,4126,摩托车钥匙,dlc4
+道具,Item,4127,没写完的符咒,dlc4
+道具,Item,4128,鸭子救生圈,dlc4
+道具,Item,4129,旧时的古币,dlc4
+道具,Item,4130,陈旧的破帽子,dlc4
+道具,Item,4131,六芒星十字架,dlc4
+道具,Item,4132,星月睡帽,dlc4
+道具,Item,4133,鼓棒,dlc4
+道具,Item,4134,荧光棒,dlc4
+道具,Item,4135,秘密写真底片,dlc4
+道具,Item,4136,通缉令,dlc4
+道具,Item,4137,航海家帽子,dlc4
+道具,Item,4138,万宝槌(赝品),dlc4
+道具,Item,4139,奇怪的鱼,dlc4
+道具,Item,4140,白色的塑料椅,dlc4
+道具,Item,4141,四次元阳电子炸弹,dlc4
+道具,Item,4142,战车模型,dlc4
+道具,Item,4143,社团观察记录,dlc4
+道具,Item,4144,恒常燃烧的火炬,dlc4
+道具,Item,4145,遗留的酒瓶,dlc4
+徽章,Badge,4000,恶魔之妹制霸的证明-简单,dlc4
+徽章,Badge,4001,恶魔之妹制霸的证明-普通,dlc4
+徽章,Badge,4002,恶魔之妹制霸的证明-困难,dlc4
+徽章,Badge,4003,恶魔之妹制霸的证明-疯狂,dlc4
+料理,Food,4000,炸番茄条,dlc4
+料理,Food,4001,蜜桃红烧肉,dlc4
+料理,Food,4002,逆转天地！,dlc4
+料理,Food,4003,红豆大福,dlc4
+料理,Food,4004,铜锣烧,dlc4
+料理,Food,4005,汉宫藏娇,dlc4
+料理,Food,4006,石锅竹笋炖肉,dlc4
+料理,Food,4007,竹筒粉蒸肉,dlc4
+料理,Food,4008,翠竹迎春,dlc4
+料理,Food,4009,梅子茶泡饭,dlc4
+料理,Food,4010,海胆蒸蛋,dlc4
+料理,Food,4011,幻想风靡,dlc4
+料理,Food,4012,绿野仙菇,dlc4
+料理,Food,4013,花鸟风月,dlc4
+料理,Food,4014,幽梦,dlc4
+料理,Food,4015,香椿煎饼,dlc4
+料理,Food,4016,毒瘴花园,dlc4
+料理,Food,4017,小小的甜蜜「毒药」,dlc4
+食谱,Recipe,4000,炸番茄条,dlc4
+食谱,Recipe,4001,蜜桃红烧肉,dlc4
+食谱,Recipe,4002,逆转天地！,dlc4
+食谱,Recipe,4003,红豆大福,dlc4
+食谱,Recipe,4004,铜锣烧,dlc4
+食谱,Recipe,4005,汉宫藏娇,dlc4
+食谱,Recipe,4006,石锅竹笋炖肉,dlc4
+食谱,Recipe,4007,竹筒粉蒸肉,dlc4
+食谱,Recipe,4008,翠竹迎春,dlc4
+食谱,Recipe,4009,梅子茶泡饭,dlc4
+食谱,Recipe,4010,海胆蒸蛋,dlc4
+食谱,Recipe,4011,幻想风靡,dlc4
+食谱,Recipe,4012,绿野仙菇,dlc4
+食谱,Recipe,4013,花鸟风月,dlc4
+食谱,Recipe,4014,幽梦,dlc4
+食谱,Recipe,4015,香椿煎饼,dlc4
+食谱,Recipe,4016,毒瘴花园,dlc4
+食谱,Recipe,4017,小小的甜蜜「毒药」,dlc4
+食材,Ingredient,5000,可可豆,dlc5
+食材,Ingredient,5001,西蓝花,dlc5
+食材,Ingredient,5002,噗噗呦果,dlc5
+食材,Ingredient,5003,薜荔,dlc5
+食材,Ingredient,5004,银耳,dlc5
+食材,Ingredient,5005,强效辣椒素,dlc5
+酒水,Beverage,5000,海的女儿,dlc5
+酒水,Beverage,5001,魔界咖啡,dlc5
+酒水,Beverage,5002,莫吉托爆浆球,dlc5
+酒水,Beverage,5003,太空啤酒,dlc5
+酒水,Beverage,5004,卫星冰咖啡,dlc5
+厨具,Cooker,5000,「魔人经板」,dlc5
+厨具,Cooker,5001,「三位一体」,dlc5
+道具,Item,5000,唱片「月之都」 ~ 其一,dlc5
+道具,Item,5001,唱片「月之都」 ~ 其二,dlc5
+道具,Item,5002,唱片「月之都」 ~ 其三,dlc5
+道具,Item,5003,唱片「魔界」 ~ 其一,dlc5
+道具,Item,5004,唱片「魔界」 ~ 其二,dlc5
+道具,Item,5005,唱片「魔界」 ~ 其三,dlc5
+道具,Item,5006,唱片「天罗地网」 ~ 其一,dlc5
+道具,Item,5007,唱片「天罗地网」 ~ 其二,dlc5
+道具,Item,5009,军乐队礼服,dlc5
+道具,Item,5010,海滩度假装,dlc5
+道具,Item,5011,蓬松松糖果,dlc5
+道具,Item,5012,门无杂宾,dlc5
+道具,Item,5013,杜门谢客,dlc5
+道具,Item,5014,造物者之盒,dlc5
+道具,Item,5015,特殊的噗噗呦果,dlc5
+徽章,Badge,5000,创造与无限的证明,dlc5
+徽章,Badge,5001,捕获反狱王的证明·简单,dlc5
+徽章,Badge,5002,捕获反狱王的证明·普通,dlc5
+徽章,Badge,5003,捕获反狱王的证明·困难,dlc5
+徽章,Badge,5004,捕获反狱王的证明·疯狂,dlc5
+徽章,Badge,5005,万物皆可肉鸽？,dlc5
+徽章,Badge,5006,肉鸽的灵魂在于选择,dlc5
+徽章,Badge,5007,你所不知道的卡牌黑市,dlc5
+徽章,Badge,5008,强欲之夜雀,dlc5
+徽章,Badge,5009,鱼肉菜蛋，营养管饱,dlc5
+徽章,Badge,5010,完美的黄金回旋！,dlc5
+徽章,Badge,5011,大吉猫咪的聚宝功,dlc5
+徽章,Badge,5012,Buff栏要塞不下了！,dlc5
+徽章,Badge,5013,宝货盈门，金卡满堂,dlc5
+徽章,Badge,5014,鸟脑袋的地狱试炼官,dlc5
+徽章,Badge,5015,一个筋斗，这头到那头,dlc5
+徽章,Badge,5016,一元购,dlc5
+徽章,Badge,5017,粮粮粮粮粮草征收人,dlc5
+徽章,Badge,5018,风风火火闯九州,dlc5
+徽章,Badge,5019,轮回·终末,dlc5
+徽章,Badge,5020,擦弹与决死,dlc5
+徽章,Badge,5021,记忆开始收束？,dlc5
+徽章,Badge,5022,千金散尽还复来,dlc5
+徽章,Badge,5023,富可敌魔理沙,dlc5
+徽章,Badge,5024,能收购八云钱庄程度的资产,dlc5
+徽章,Badge,5025,香霖堂至尊VIP客户,dlc5
+徽章,Badge,5026,收集狂,dlc5
+徽章,Badge,5027,胜利的法则已然确定,dlc5
+徽章,Badge,5028,生存模式制霸的证明,dlc5
+徽章,Badge,5029,代理巫女,dlc5
+徽章,Badge,5030,恶属性效果绝佳,dlc5
+徽章,Badge,5031,结束了…再一次…,dlc5
+徽章,Badge,5032,实石求石,dlc5
+料理,Food,5000,鳗鱼嫩蛋丼,dlc5
+料理,Food,5001,竹筒烧醉虾,dlc5
+料理,Food,5002,牛肉鸳鸯火锅,dlc5
+料理,Food,5003,猫咪可露丽,dlc5
+料理,Food,5004,猫咪披萨,dlc5
+料理,Food,5005,猫咪戏水,dlc5
+料理,Food,5006,长发公主,dlc5
+料理,Food,5007,海胆信玄饼,dlc5
+料理,Food,5008,疯帽子茶会,dlc5
+料理,Food,5009,桃花琉璃卷,dlc5
+料理,Food,5010,荷塘月色,dlc5
+料理,Food,5011,龙吟桃子,dlc5
+料理,Food,5012,分子蛋,dlc5
+料理,Food,5013,生命之源,dlc5
+料理,Food,5014,火星,dlc5
+料理,Food,5015,养心粥,dlc5
+料理,Food,5016,胡辣汤,dlc5
+料理,Food,5017,至尊海鲜面,dlc5
+食谱,Recipe,5000,鳗鱼嫩蛋丼,dlc5
+食谱,Recipe,5001,竹筒烧醉虾,dlc5
+食谱,Recipe,5002,牛肉鸳鸯火锅,dlc5
+食谱,Recipe,5003,猫咪可露丽,dlc5
+食谱,Recipe,5004,猫咪披萨,dlc5
+食谱,Recipe,5005,猫咪戏水,dlc5
+食谱,Recipe,5006,长发公主,dlc5
+食谱,Recipe,5007,海胆信玄饼,dlc5
+食谱,Recipe,5008,疯帽子茶会,dlc5
+食谱,Recipe,5009,桃花琉璃卷,dlc5
+食谱,Recipe,5010,荷塘月色,dlc5
+食谱,Recipe,5011,龙吟桃子,dlc5
+食谱,Recipe,5012,分子蛋,dlc5
+食谱,Recipe,5013,生命之源,dlc5
+食谱,Recipe,5014,火星,dlc5
+食谱,Recipe,5015,养心粥,dlc5
+食谱,Recipe,5016,胡辣汤,dlc5
+食谱,Recipe,5017,至尊海鲜面,dlc5
+道具,Item,2500,朋克演出服,dlcmusic
+徽章,Badge,2500,原始与野性徽章 ~ 银,dlcmusic
+徽章,Badge,2501,原始与野性徽章 ~ 金,dlcmusic
+徽章,Badge,2502,雨顺与风调徽章 ~ 银,dlcmusic
+徽章,Badge,2503,雨顺与风调徽章 ~ 金,dlcmusic
+徽章,Badge,2504,孤独与节制徽章 ~ 银,dlcmusic
+徽章,Badge,2505,孤独与节制徽章 ~ 金,dlcmusic
+徽章,Badge,2506,魔法与诅咒徽章 ~ 银,dlcmusic
+徽章,Badge,2507,魔法与诅咒徽章 ~ 金,dlcmusic
+徽章,Badge,2508,终古与刹那徽章 ~ 银,dlcmusic
+徽章,Badge,2509,终古与刹那徽章 ~ 金,dlcmusic
+徽章,Badge,2510,樱开与樱落徽章 ~ 银,dlcmusic
+徽章,Badge,2511,樱开与樱落徽章 ~ 金,dlcmusic
+徽章,Badge,2512,开端与结局徽章 ~ 银,dlcmusic
+徽章,Badge,2513,开端与结局徽章 ~ 金,dlcmusic
+徽章,Badge,2514,幽深与回响徽章 ~ 银,dlcmusic
+徽章,Badge,2515,幽深与回响徽章 ~ 金,dlcmusic
+徽章,Badge,2516,丰收与寂寥徽章 ~ 银,dlcmusic
+徽章,Badge,2517,丰收与寂寥徽章 ~ 金,dlcmusic
+徽章,Badge,2518,吞噬与破灭徽章 ~ 银,dlcmusic
+徽章,Badge,2519,吞噬与破灭徽章 ~ 金,dlcmusic
+徽章,Badge,2520,灼热与躁动徽章 ~ 银,dlcmusic
+徽章,Badge,2521,灼热与躁动徽章 ~ 金,dlcmusic
+徽章,Badge,2522,寂寥与偏爱徽章 ~ 银,dlcmusic
+徽章,Badge,2523,寂寥与偏爱徽章 ~ 金,dlcmusic
+徽章,Badge,2524,怪诞与常理徽章 ~ 银,dlcmusic
+徽章,Badge,2525,怪诞与常理徽章 ~ 金,dlcmusic
+徽章,Badge,2526,爱乐徽章,dlcmusic
+徽章,Badge,2527,博丽神社大祭徽章 ~ 银,dlcmusic
+徽章,Badge,2528,博丽神社大祭徽章 ~ 金,dlcmusic
+徽章,Badge,2529,静寂与晨暮徽章 ~ 银,dlcmusic
+徽章,Badge,2530,静寂与晨暮徽章 ~ 金,dlcmusic
+徽章,Badge,2531,阴阳与协调徽章 ~ 银,dlcmusic
+徽章,Badge,2532,阴阳与协调徽章 ~ 金,dlcmusic
+徽章,Badge,2533,风灵与芳华徽章 ~ 银,dlcmusic
+徽章,Badge,2534,风灵与芳华徽章 ~ 金,dlcmusic
+徽章,Badge,2535,朽梦与孑遗徽章 ~ 银,dlcmusic
+徽章,Badge,2536,朽梦与孑遗徽章 ~ 金,dlcmusic
+徽章,Badge,2537,幽闭与禁忌徽章 ~ 银,dlcmusic
+徽章,Badge,2538,幽闭与禁忌徽章 ~ 金,dlcmusic
+徽章,Badge,2539,奋进与守旧徽章 ~ 银,dlcmusic
+徽章,Badge,2540,奋进与守旧徽章 ~ 金,dlcmusic
+徽章,Badge,2541,梦幻与茶会徽章 ~ 银,dlcmusic
+徽章,Badge,2542,梦幻与茶会徽章 ~ 金,dlcmusic
+徽章,Badge,2543,困兽与搏斗徽章 ~ 银,dlcmusic
+徽章,Badge,2544,困兽与搏斗徽章 ~ 金,dlcmusic
